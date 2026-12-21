@@ -7,11 +7,7 @@
 
 
 
-<p align="center">
-  <img src="images/thumbnail.png" alt="Artist's concept of TRAPPIST-1 e" width="360">
-</p>
-
-<p align="center"><em>AI-generated artist's concept — not a real photograph. See the report for actual JWST NIRSpec/PRISM data.</em></p>
+**Analysis figure:** [Quantitative observational-analysis diagnostic](figures/trappist1e_transmission_spectrum.png).
 
 One of the most Earth-like planets known by size and insolation, and
 one of JWST's highest-priority habitable-zone targets. This repo tests
