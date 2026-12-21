@@ -147,7 +147,7 @@ footer a:hover { color: var(--accent); }
 .callout { background: var(--accent-soft); border-left: 3px solid var(--accent); padding: 1rem 1.2rem; border-radius: 6px; font-size: .93rem; }
 .hero-banner { margin: 1.5rem 0 0; border-radius: 12px; overflow: hidden; border: 1px solid var(--line); }
 .hero-banner img { width: 100%; height: auto; display: block; }
-.ai-credit { color: var(--muted); font-size: .72rem; font-style: italic; margin: .5rem 0 0; }
+
 </style>
   <!-- Search discovery metadata: maintained by the portfolio indexing workflow. -->
   <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
@@ -214,10 +214,7 @@ footer a:hover { color: var(--accent); }
     </div>
   </header>
 
-  <div class="hero-banner">
-    <img src="images/hero.png" alt="Artist's concept of the rocky habitable-zone exoplanet TRAPPIST-1 e">
-  </div>
-  <p class="ai-credit">AI-generated artist's concept of TRAPPIST-1 e — not a real photograph. All data and figures in this report come from actual JWST NIRSpec/PRISM observations (see below).</p>
+  <p class="muted"><a href="figures/trappist1e_transmission_spectrum.png">View the quantitative observational-analysis diagnostic</a>.</p>
 
   <section>
     <h2>The planet, in numbers</h2>
@@ -238,10 +235,7 @@ footer a:hover { color: var(--accent); }
     <h2>A crowded, temperate system built for atmosphere-hunting</h2>
     <p>TRAPPIST-1 is a system of seven roughly Earth-sized rocky planets around an ultracool M dwarf, discovered by the TRAPPIST, Spitzer, and K2 surveys and refined through years of follow-up. Planet e sits in the conventional habitable zone, and its small, cool, nearby host star gives an unusually favorable transit depth for atmospheric spectroscopy on a rocky planet — one of the reasons it's a flagship JWST target despite its Earth-like size.</p>
     <p>Espinoza et al. (2025), part of the JWST-TST DREAMS program, combined four NIRSpec/PRISM transits of TRAPPIST-1e and corrected the resulting spectrum for contamination from unocculted starspots and faculae on the host star — a real, significant systematic for any planet transiting an active M dwarf, since spots and faculae imprint their own wavelength-dependent signal on the transit depth independent of the planet's atmosphere.</p>
-    <div class="figure">
-      <img src="images/3d-render.png" alt="Close-up 3D-rendered concept of TRAPPIST-1 e's rocky surface">
-      <p class="ai-credit">AI-generated 3D-render-style concept — one of several atmosphere scenarios still statistically consistent with the flat spectrum below, not a confirmed depiction.</p>
-    </div>
+    
   </section>
 
   <section>
@@ -266,10 +260,7 @@ footer a:hover { color: var(--accent); }
   <section>
     <h2>Data and method notes</h2>
     <p>System parameters come from the NASA Exoplanet Archive TAP service. The final product and the 24 pipeline/visit tables come from the authors' Zenodo archive—see <a href="data/SOURCE.md">data/SOURCE.md</a> and <a href="data/pipeline_visits/SOURCE.md">the pipeline-product provenance</a>. The complete audit is in <a href="scripts/analyze_spectrum.py">scripts/analyze_spectrum.py</a>; machine-readable results are available as <a href="figures/analysis_summary.json">JSON</a> and <a href="figures/pipeline_visit_metrics.csv">CSV</a>. These descriptive diagonal-error fits neither reproduce the paper's covariance model nor perform atmospheric retrieval or model selection.</p>
-    <div class="figure">
-      <img src="images/instrument.png" alt="AI-generated illustration of the James Webb Space Telescope">
-      <p class="ai-credit">AI-generated illustration of the James Webb Space Telescope, whose NIRSpec instrument took the real PRISM transit spectra used in this report. Not an official mission photograph — see <a href="https://www.jwst.nasa.gov/">NASA/JWST</a> for real imagery.</p>
-    </div>
+    <p class="muted">Official facility information: <a href="https://www.jwst.nasa.gov/">NASA/JWST</a>.</p>
   </section>
 
   <section>
