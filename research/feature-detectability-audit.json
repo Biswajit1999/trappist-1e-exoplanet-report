@@ -1,0 +1,242 @@
+{
+  "inputBlob": "04d54160bbd4a7e284f108a8867738e3c5ab20b2",
+  "n": 67,
+  "checks": [
+    "67 bins",
+    "positive finite errors",
+    "synthetic 100 ppm amplitude recovery after profiling"
+  ],
+  "scenarios": [
+    {
+      "rho": 0,
+      "templates": [
+        {
+          "centerUm": 1.4,
+          "sigmaWidthUm": 0.08,
+          "observedAmplitudePpm": -26.79541282704671,
+          "conditionalSigmaPpm": 34.55940898144477,
+          "observedZ": -0.7753434915925035,
+          "amplitudeFor90PercentPowerPpm": 147.9678916272596
+        },
+        {
+          "centerUm": 1.4,
+          "sigmaWidthUm": 0.16,
+          "observedAmplitudePpm": -18.578016346176167,
+          "conditionalSigmaPpm": 25.769325154994863,
+          "observedZ": -0.7209353071698579,
+          "amplitudeFor90PercentPowerPpm": 110.3326944592468
+        },
+        {
+          "centerUm": 1.4,
+          "sigmaWidthUm": 0.24,
+          "observedAmplitudePpm": -17.11587155804305,
+          "conditionalSigmaPpm": 22.314899315424586,
+          "observedZ": -0.7670154059898516,
+          "amplitudeFor90PercentPowerPpm": 95.54239209793101
+        },
+        {
+          "centerUm": 2.7,
+          "sigmaWidthUm": 0.08,
+          "observedAmplitudePpm": -5.637557539507707,
+          "conditionalSigmaPpm": 34.73827232109732,
+          "observedZ": -0.1622866412986202,
+          "amplitudeFor90PercentPowerPpm": 148.73370423915955
+        },
+        {
+          "centerUm": 2.7,
+          "sigmaWidthUm": 0.16,
+          "observedAmplitudePpm": -2.8259262081563925,
+          "conditionalSigmaPpm": 26.401195887226994,
+          "observedZ": -0.10703781071991467,
+          "amplitudeFor90PercentPowerPpm": 113.0380815820289
+        },
+        {
+          "centerUm": 2.7,
+          "sigmaWidthUm": 0.24,
+          "observedAmplitudePpm": -2.656240427562924,
+          "conditionalSigmaPpm": 22.939123640263656,
+          "observedZ": -0.11579520077657134,
+          "amplitudeFor90PercentPowerPpm": 98.21504073316892
+        },
+        {
+          "centerUm": 4.3,
+          "sigmaWidthUm": 0.08,
+          "observedAmplitudePpm": -54.290038752430355,
+          "conditionalSigmaPpm": 45.778599777133536,
+          "observedZ": -1.1859261536336525,
+          "amplitudeFor90PercentPowerPpm": 196.00343554218404
+        },
+        {
+          "centerUm": 4.3,
+          "sigmaWidthUm": 0.16,
+          "observedAmplitudePpm": -34.87207694127509,
+          "conditionalSigmaPpm": 33.90660409258083,
+          "observedZ": -1.028474477893984,
+          "amplitudeFor90PercentPowerPpm": 145.17287383337816
+        },
+        {
+          "centerUm": 4.3,
+          "sigmaWidthUm": 0.24,
+          "observedAmplitudePpm": -15.376499882343385,
+          "conditionalSigmaPpm": 28.04762651020117,
+          "observedZ": -0.5482282030798868,
+          "amplitudeFor90PercentPowerPpm": 120.08735919331112
+        }
+      ]
+    },
+    {
+      "rho": 0.3,
+      "templates": [
+        {
+          "centerUm": 1.4,
+          "sigmaWidthUm": 0.08,
+          "observedAmplitudePpm": -27.552466909182844,
+          "conditionalSigmaPpm": 44.82547963153392,
+          "observedZ": -0.6146608387833106,
+          "amplitudeFor90PercentPowerPpm": 191.92260249068244
+        },
+        {
+          "centerUm": 1.4,
+          "sigmaWidthUm": 0.16,
+          "observedAmplitudePpm": -18.77059012931268,
+          "conditionalSigmaPpm": 34.523813585822246,
+          "observedZ": -0.5436997880506782,
+          "amplitudeFor90PercentPowerPpm": 147.8154881054074
+        },
+        {
+          "centerUm": 1.4,
+          "sigmaWidthUm": 0.24,
+          "observedAmplitudePpm": -17.238180735006292,
+          "conditionalSigmaPpm": 30.092980670607826,
+          "observedZ": -0.5728306186646054,
+          "amplitudeFor90PercentPowerPpm": 128.84464850080218
+        },
+        {
+          "centerUm": 2.7,
+          "sigmaWidthUm": 0.08,
+          "observedAmplitudePpm": -4.852874289553435,
+          "conditionalSigmaPpm": 40.749537019611985,
+          "observedZ": -0.11909029266314948,
+          "amplitudeFor90PercentPowerPpm": 174.4712440197199
+        },
+        {
+          "centerUm": 2.7,
+          "sigmaWidthUm": 0.16,
+          "observedAmplitudePpm": -4.424990646022252,
+          "conditionalSigmaPpm": 34.06707156319126,
+          "observedZ": -0.12989054952417334,
+          "amplitudeFor90PercentPowerPpm": 145.85992358338208
+        },
+        {
+          "centerUm": 2.7,
+          "sigmaWidthUm": 0.24,
+          "observedAmplitudePpm": -4.89699351639058,
+          "conditionalSigmaPpm": 30.359731195634478,
+          "observedZ": -0.16129897477796953,
+          "amplitudeFor90PercentPowerPpm": 129.98675462882798
+        },
+        {
+          "centerUm": 4.3,
+          "sigmaWidthUm": 0.08,
+          "observedAmplitudePpm": -43.55500881261028,
+          "conditionalSigmaPpm": 47.27444873224544,
+          "observedZ": -0.9213224052447139,
+          "amplitudeFor90PercentPowerPpm": 202.40798997769494
+        },
+        {
+          "centerUm": 4.3,
+          "sigmaWidthUm": 0.16,
+          "observedAmplitudePpm": -43.05304085193313,
+          "conditionalSigmaPpm": 41.79075202283505,
+          "observedZ": -1.030204980001517,
+          "amplitudeFor90PercentPowerPpm": 178.9292597467917
+        },
+        {
+          "centerUm": 4.3,
+          "sigmaWidthUm": 0.24,
+          "observedAmplitudePpm": -17.533535245690654,
+          "conditionalSigmaPpm": 36.261801218388875,
+          "observedZ": -0.483526318510597,
+          "amplitudeFor90PercentPowerPpm": 155.2567717744427
+        }
+      ]
+    },
+    {
+      "rho": 0.6,
+      "templates": [
+        {
+          "centerUm": 1.4,
+          "sigmaWidthUm": 0.08,
+          "observedAmplitudePpm": -29.344804519859093,
+          "conditionalSigmaPpm": 54.04955131355154,
+          "observedZ": -0.5429241095753857,
+          "amplitudeFor90PercentPowerPpm": 231.41594104110916
+        },
+        {
+          "centerUm": 1.4,
+          "sigmaWidthUm": 0.16,
+          "observedAmplitudePpm": -18.75971906989125,
+          "conditionalSigmaPpm": 46.84387190181244,
+          "observedZ": -0.4004732808853364,
+          "amplitudeFor90PercentPowerPpm": 200.56445307528654
+        },
+        {
+          "centerUm": 1.4,
+          "sigmaWidthUm": 0.24,
+          "observedAmplitudePpm": -16.835321457810227,
+          "conditionalSigmaPpm": 42.04885201400117,
+          "observedZ": -0.4003752932946779,
+          "amplitudeFor90PercentPowerPpm": 180.03432816802453
+        },
+        {
+          "centerUm": 2.7,
+          "sigmaWidthUm": 0.08,
+          "observedAmplitudePpm": -3.2690530502163986,
+          "conditionalSigmaPpm": 39.21911587558637,
+          "observedZ": -0.08335356310903892,
+          "amplitudeFor90PercentPowerPpm": 167.91866697464272
+        },
+        {
+          "centerUm": 2.7,
+          "sigmaWidthUm": 0.16,
+          "observedAmplitudePpm": -8.634440790273114,
+          "conditionalSigmaPpm": 40.44135854228336,
+          "observedZ": -0.21350521103897627,
+          "amplitudeFor90PercentPowerPpm": 173.15176197766013
+        },
+        {
+          "centerUm": 2.7,
+          "sigmaWidthUm": 0.24,
+          "observedAmplitudePpm": -12.471653354181461,
+          "conditionalSigmaPpm": 39.25628850325282,
+          "observedZ": -0.3176982294989004,
+          "amplitudeFor90PercentPowerPpm": 168.07782349682176
+        },
+        {
+          "centerUm": 4.3,
+          "sigmaWidthUm": 0.08,
+          "observedAmplitudePpm": -33.47606411373547,
+          "conditionalSigmaPpm": 38.898391945714586,
+          "observedZ": -0.8606027765994452,
+          "amplitudeFor90PercentPowerPpm": 166.54547093060688
+        },
+        {
+          "centerUm": 4.3,
+          "sigmaWidthUm": 0.16,
+          "observedAmplitudePpm": -60.413124598508446,
+          "conditionalSigmaPpm": 44.132344172507885,
+          "observedZ": -1.3689081269365841,
+          "amplitudeFor90PercentPowerPpm": 188.95490728098594
+        },
+        {
+          "centerUm": 4.3,
+          "sigmaWidthUm": 0.24,
+          "observedAmplitudePpm": -23.501170325946063,
+          "conditionalSigmaPpm": 43.30194224320265,
+          "observedZ": -0.5427278571929455,
+          "amplitudeFor90PercentPowerPpm": 185.3994986005749
+        }
+      ]
+    }
+  ]
+}
