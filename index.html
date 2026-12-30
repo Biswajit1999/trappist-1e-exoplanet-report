@@ -257,6 +257,12 @@ footer a:hover { color: var(--accent); }
     <p class="callout">The final product does not reject a fitted constant under this diagonal-error likelihood. Its reduced χ² of 0.649 and standardized-residual RMS of 0.800 may reflect conservative marginal errors and/or covariance that this calculation omits; p = 0.988 is not proof that no atmosphere exists. Across all six reductions, visit 104 is lower than visits 001–003; its median weighted depth is 4715.2 ppm, 360.2 ppm below the median of the earlier visit medians, and its between-pipeline range reaches 160.0 ppm. This is a visit-level systematic-sensitivity diagnostic, not a planetary-atmosphere detection. Espinoza et al. (2025)'s full retrieval—not this audit—rules out cloudy primary atmospheres with at least 80% H2 by volume at better than 3σ.</p>
   </section>
 
+  <section id="visit-shape">
+    <h2>Matched-bin visit-shape sensitivity</h2>
+    <p>Four visits, six reductions, and 59 exactly matched wavelength bins. Removing a constant depth offset leaves median pair RMS values of 186–254 ppm; rankings change with wavelength range and weighting. These are observed differences including noise, not an atmospheric detection.</p>
+    <div class="figure"><a href="research/visit-shape/visit_shape.svg"><img src="research/visit-shape/visit_shape.png" alt="Six pairwise offset-removed spectral comparisons"></a><figcaption>Blue envelope: range of six correlated reductions, not a confidence interval. <a href="research/visit-shape/visit_shape.pdf">PDF</a> · <a href="research/visit-shape/pair_matrix.svg">RMS matrix</a> · <a href="research/visit-shape/sensitivity.csv">Sensitivity table</a> · <a href="research/visit-shape/README.md">Methods and limitations</a></figcaption></div>
+  </section>
+
   <section>
     <h2>Data and method notes</h2>
     <p>System parameters come from the NASA Exoplanet Archive TAP service. The final product and the 24 pipeline/visit tables come from the authors' Zenodo archive—see <a href="data/SOURCE.md">data/SOURCE.md</a> and <a href="data/pipeline_visits/SOURCE.md">the pipeline-product provenance</a>. The complete audit is in <a href="scripts/analyze_spectrum.py">scripts/analyze_spectrum.py</a>; machine-readable results are available as <a href="figures/analysis_summary.json">JSON</a> and <a href="figures/pipeline_visit_metrics.csv">CSV</a>. These descriptive diagonal-error fits neither reproduce the paper's covariance model nor perform atmospheric retrieval or model selection.</p>

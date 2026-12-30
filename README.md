@@ -23,6 +23,13 @@ Espinoza et al. (2025) actually publish.
 
 Rebuild the inventory and browser with `python scripts/evidence_catalog.py` and `python scripts/render_evidence_page.py`.
 
+
+## Matched-bin visit-shape sensitivity
+
+[New investigation and reproducible outputs](research/visit-shape/README.md) — comparing 59 common wavelength bins across four visits and six reductions. After removing a constant offset, the primary median pair RMS ranges from 185.94 to 254.17 ppm; the ranking changes under alternative weights and wavelength windows. These differences include measurement noise, and are not an atmospheric detection.
+
+![Pairwise offset-removed spectral differences](research/visit-shape/visit_shape.png)
+
 ## Data sources
 
 - **System parameters** — from the NASA Exoplanet Archive TAP
