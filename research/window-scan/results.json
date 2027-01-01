@@ -1,0 +1,108 @@
+{
+  "target": "TRAPPIST-1 e",
+  "reference": "Espinoza et al. (2025), https://doi.org/10.3847/2041-8213/adf42e; Zenodo 16125662",
+  "source": "data/trappist1e_decontaminated_spectrum.txt",
+  "source_git_blob": "04d54160bbd4a7e284f108a8867738e3c5ab20b2",
+  "source_sha256": "d07c0aa4916a714f5cdb6205d653b3bf57159e2cde9e18c1c616c43786ea8835",
+  "date": "2027-01-02",
+  "n_bins": 67,
+  "n_windows": 320,
+  "window_widths_bins": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "rho_grid": [
+    0,
+    0.3,
+    0.6
+  ],
+  "n_calibration": 20000,
+  "n_independent_null_validation": 10000,
+  "seed": 20270102,
+  "numpy_version": "2.3.5",
+  "boundary": "Combined stellar-contamination-corrected deviation spectrum; the unknown covariance and stellar-correction uncertainty are not recovered.",
+  "method": "Two-sided maximum absolute profiled GLS top-hat z across contiguous 2–6 bin windows; constant offset fitted for every template; independent Gaussian null simulations for each assumed AR(1) covariance; no measurement of covariance, no molecular assignment.",
+  "results": [
+    {
+      "leaf": 1,
+      "rho": 0,
+      "global_p": 0.7260636968151593,
+      "local_p_unadjusted": 0.012571590680326407,
+      "max_abs_z": 2.495680134465438,
+      "signed_z": 2.495680134465438,
+      "peak_window_bins": [
+        53,
+        58
+      ],
+      "peak_window_centres_um": [
+        3.431,
+        4.026
+      ],
+      "amplitude_ppm": 43.08020981553913,
+      "amplitude_se_ppm": 17.261911580975376,
+      "null95_max_z": 3.5868245976015745,
+      "independent_null_fpr": 0.0554,
+      "central_four_bin_injected_power": {
+        "2": 0.1619,
+        "3": 0.4202,
+        "4": 0.7639,
+        "5": 0.9502
+      }
+    },
+    {
+      "leaf": 1,
+      "rho": 0.3,
+      "global_p": 0.9559022048897555,
+      "local_p_unadjusted": 0.026079690907206025,
+      "max_abs_z": 2.225023048532713,
+      "signed_z": 2.225023048532713,
+      "peak_window_bins": [
+        53,
+        58
+      ],
+      "peak_window_centres_um": [
+        3.431,
+        4.026
+      ],
+      "amplitude_ppm": 47.19107585976562,
+      "amplitude_se_ppm": 21.20925259218581,
+      "null95_max_z": 3.679995761558027,
+      "independent_null_fpr": 0.0459,
+      "central_four_bin_injected_power": {
+        "2": 0.134,
+        "3": 0.3632,
+        "4": 0.7109,
+        "5": 0.9294
+      }
+    },
+    {
+      "leaf": 1,
+      "rho": 0.6,
+      "global_p": 0.8276586170691466,
+      "local_p_unadjusted": 0.010374940705468497,
+      "max_abs_z": 2.5630757599917793,
+      "signed_z": -2.5630757599917793,
+      "peak_window_bins": [
+        59,
+        61
+      ],
+      "peak_window_centres_um": [
+        4.157,
+        4.432
+      ],
+      "amplitude_ppm": -73.18296310012381,
+      "amplitude_se_ppm": 28.552789676555847,
+      "null95_max_z": 3.709995722703993,
+      "independent_null_fpr": 0.0497,
+      "central_four_bin_injected_power": {
+        "2": 0.1195,
+        "3": 0.3261,
+        "4": 0.6723,
+        "5": 0.9228
+      }
+    }
+  ]
+}
