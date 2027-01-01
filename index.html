@@ -200,24 +200,38 @@ footer a:hover { color: var(--accent); }
   "image": "https://biswajit1999.github.io/trappist-1e-exoplanet-report/figures/trappist1e_spectral_audit.png"
 }
   </script>
+<style>
+/* Research-first report: retain existing figures, remove the decorative masthead. */
+.hero.research-masthead{display:block;min-height:0;isolation:auto;overflow:visible;background:none!important;border-bottom:1px solid var(--line,#c9d0d5);padding:2.6rem 0 1.6rem;margin:0;text-align:left;color:var(--text,inherit)}
+.hero.research-masthead::before,.hero.research-masthead::after{display:none!important}
+.hero.research-masthead h1{font-family:Georgia,"Times New Roman",serif;font-weight:600;font-size:clamp(2.2rem,6vw,4rem);line-height:1.04;letter-spacing:-.04em;margin:.45rem 0 .75rem;color:inherit}
+.hero.research-masthead .scope-line{font-size:.92rem;color:var(--muted,inherit);margin:0;letter-spacing:0;text-transform:none}
+.hero.research-masthead .research-question{font-family:Georgia,"Times New Roman",serif;font-size:clamp(1.25rem,3vw,1.8rem);line-height:1.3;margin:0 0 .75rem;color:inherit;font-weight:400}
+.hero.research-masthead .result-lead{font-size:1.05rem;line-height:1.65;max-width:76ch;margin:0;color:inherit}
+#rd-20270101{margin:1.8rem 0 3.2rem;padding:0 0 1.6rem;border-bottom:1px solid var(--line,#c9d0d5);background:none;box-shadow:none;border-radius:0}
+#rd-20270101 h2{font-family:Georgia,"Times New Roman",serif;font-weight:600;font-size:1.45rem;margin:0 0 .75rem}
+#rd-20270101 .table-scroll{overflow:auto;max-width:100%;margin:1rem 0;border-top:2px solid currentColor;border-bottom:1px solid currentColor}
+#rd-20270101 table{width:100%;border-collapse:collapse;font-size:.88rem;font-variant-numeric:tabular-nums;white-space:nowrap}
+#rd-20270101 th,#rd-20270101 td{text-align:right;padding:.55rem .7rem;border-bottom:1px solid var(--line,#c9d0d5)}
+#rd-20270101 th{font-weight:600;white-space:normal;vertical-align:bottom;background:transparent;color:inherit}
+#rd-20270101 td:first-child,#rd-20270101 th:first-child{text-align:left}
+#rd-20270101 tr:last-child td{border-bottom:0}
+#rd-20270101 .boundary{border-left:3px solid var(--accent,#526b80);padding-left:.9rem;max-width:77ch}
+#rd-20270101 .evidence-links{font-size:.88rem;line-height:1.6;overflow-wrap:anywhere}
+.reveal,.intro{opacity:1!important;transform:none!important;transition:none!important}
+.card,.figure{box-shadow:none!important;transition:none!important}.card:hover,.figure:hover{transform:none!important;box-shadow:none!important}
+@media(max-width:600px){.hero.research-masthead{padding-top:1.7rem}#rd-20270101 th,#rd-20270101 td{padding:.45rem .5rem}}
+</style>
 </head>
 <body>
 <div class="wrap">
-  <header class="hero">
-    <p class="kicker">Exoplanet Atmosphere Report · JWST NIRSpec/PRISM</p>
-    <h1>TRAPPIST-1 e</h1>
-    <p class="tagline">One of the most Earth-like planets known by size and insolation, orbiting an ultracool dwarf 12.4 parsecs away, and one of JWST's highest-priority habitable-zone targets. This page tests its own decontaminated NIRSpec/PRISM transmission spectrum for flatness and reports the result next to Espinoza et al. (2025)'s published atmosphere constraints.</p>
-    <div class="badges">
-      <span class="badge">Transit-discovered, 2017</span>
-      <span class="badge">NASA Exoplanet Archive parameters</span>
-      <span class="badge">JWST NIRSpec/PRISM spectrum, 4 visits (Espinoza et al. 2025)</span>
-    </div>
-  </header>
+  <header class="hero research-masthead"><p class="scope-line">JWST NIRSpec/PRISM · Biswajit Jana</p><h1>TRAPPIST-1 e</h1><p class="research-question">Visit-level depth shifts versus pipeline spread</p><p class="result-lead">The largest absolute visit shift from the first-three-visit median is 360.19 ppm.</p></header>
+<section id="rd-20270101" aria-labelledby="rd-title"><h2 id="rd-title">Numerical evidence</h2><p>For each visit, compare the median pipeline depth with the first three visit medians and express the shift relative to that visit’s full pipeline range.</p><div class="table-scroll" tabindex="0" role="region" aria-label="Numerical evidence table"><table><thead><tr><th scope="col">Visit</th><th scope="col">Shift (ppm)</th><th scope="col">Pipeline range (ppm)</th><th scope="col">Shift/range</th></tr></thead><tbody><tr><th scope="row">001</th><td>14.22</td><td>96.28</td><td>0.15</td></tr><tr><th scope="row">002</th><td>0</td><td>90.4</td><td>0</td></tr><tr><th scope="row">003</th><td>-60.42</td><td>92.58</td><td>-0.65</td></tr><tr><th scope="row">104</th><td>-360.19</td><td>160.02</td><td>-2.25</td></tr></tbody></table></div><p class="boundary"><strong>Interpretation:</strong> The range is descriptive, not an uncertainty; stellar contamination and correlated reductions prohibit a detection inference.</p><p class="evidence-links"><a href="figures/analysis_summary.json">Retained input data</a> · <a href="research/rd_20270101.py">Reproduce with Python</a> · Input blob <code>a2b05d26ab78</code> · Executed 1 January 2027</p></section>
 
   <p class="muted"><a href="figures/trappist1e_transmission_spectrum.png">View the quantitative observational-analysis diagnostic</a>.</p>
 
   <section>
-    <h2>The planet, in numbers</h2>
+    <h2>System parameters</h2>
     <p class="muted">Queried live from the NASA Exoplanet Archive TAP service (<code>pscomppars</code>).</p>
     <table class="params">
       <tr><th>Radius</th><td>0.92 Earth radii</td></tr>
